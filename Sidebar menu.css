@@ -1,0 +1,116 @@
+*{
+    margin:0;
+    padding: 0;
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+ .main_box {
+ background: url("https://images.unsplash.com/photo-1664817550969-5e76adc4a3fe?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3Ds");
+ height: 100vh;
+ background-size: cover;
+} 
+
+.btn_one{
+    color: white;
+    font-size: 30px;
+    font-weight: 700;
+    position: absolute;
+    left:16px;
+    line-height: 60px;
+    cursor: pointer;
+}
+
+.sidebar_menu{
+    position: fixed;
+    left:-250px;
+    height:100vh;
+    width:350px;
+    background-color:rgb(136, 161, 163);
+    box-shadow: 0 0 15px rgb(136, 161, 163,0.5);
+}
+
+.sidebar_menu .logo {
+    position:absolute;
+    width: 100%;
+    line-height: 60px;
+    box-shadow:0 0 15px rgb(136, 161, 163,0.5);
+}
+
+.sidebar_menu .logo a {
+    position: absolute;
+    left: 50px;
+    color:white;
+    text-decoration: none;
+    font-size:20px;
+    font-weight: 500;
+}
+
+.sidebar_menu .btn_two i {
+    color:black;
+    font-size: 25px;
+    line-height: 60px;
+    position: absolute;
+    left:275px;
+    cursor: pointer;
+}
+
+.sidebar_menu .menu{
+    position: absolute;
+    width: 100%;
+    top:80px;
+}
+
+.sidebar_menu .menu li {
+    margin:top 6px;
+    padding:14px 20px;
+}
+
+.sidebar_menu .menu i, a{
+color: white;
+text-decoration: none;
+font-size: 20px;
+}
+
+.sidebar_menu .menu i{
+    padding-right: 8px;
+}
+
+.sidebar_menu .social_media{
+    color: blueviolet;
+    opacity:0.5;
+    position:absolute;
+    left:25%;
+    bottom: 50px;   
+}
+
+.sidebar_menu .social_media i{
+    color: blueviolet;
+    padding: 0 5px;
+}
+
+#check{
+    display: none;
+}
+
+.sidebar_menu .menu li:hover {
+    box-shadow: 0 0 8px black;
+}
+
+.btn_one i:hover{
+    font-size: 40px;
+}
+
+.btn_two i:hover{
+    font-size: 30px;
+}
+
+.sidebar_menu .social_media i:hover{ 
+   transform:scale(1.2);
+}
+
+#check:checked ~ .sidebar_menu{
+    left: 0;
+}
